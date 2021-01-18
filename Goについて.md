@@ -60,7 +60,7 @@ Go言語（イメージキャラはほりねずみ）
 サンプルコード
 （いわゆる　”Hello,world”）
 
-``package main
+`package main
 
 import "fmt"
 
@@ -68,7 +68,7 @@ func main(){
 
   fmt.PrintIn("Hello,World")
 
-}``
+}`
 
 
 
@@ -81,7 +81,7 @@ func main(){
 
 あったら
 
-`$ sudo amazon-linux-extras install -y golang1.11`
+`$ sudo amazon-linux-extras install -y golang1.11`※左記の場合Goバージョンはgolang1.11
 
 
 インストールが無事終わったらバージョン確認
