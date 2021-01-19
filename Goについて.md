@@ -66,7 +66,7 @@ import "fmt"
 
 func main(){
 
-  fmt.PrintIn("Hello,World")
+  fmt.Println("Hello,World")
 
 }`
 
@@ -87,3 +87,16 @@ func main(){
 インストールが無事終わったらバージョン確認
 
 `$ go version`
+
+
+## hello World を実行
+1. go run コマンドを使用して、ソースコードファイル指定で実行する
+
+`$ go run hello.go`
+
+
+2.ビルドして実行ファイルを作成する
+
+``$ go build hello.go``
+
+`$ ./hello`
