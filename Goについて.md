@@ -6,7 +6,7 @@ Go言語（イメージキャラはほりねずみ）
 * シンプルな言語
 * 静的型付け、メモリ安全性、ガベージコレクションを備えるコンパイル言語
 * メモリ破壊がなく、並行処理を得意とする、進化したＣ言語という側面がある（らしい）。
-※YouTubeもGoで書かれているとか。
+
 
 ## 特徴
 * ソースコードはルート以下のワークスペース内におかれ、ワークスペースは以下の3つのディレクトリ階層で構成。
@@ -60,19 +60,20 @@ Go言語（イメージキャラはほりねずみ）
 サンプルコード
 （いわゆる　”Hello,world”）
 
-`package main
+`package main`
 
-import "fmt"
+`import "fmt"`
 
-func main(){
+`func main(){`
 
-  fmt.Println("Hello,World")
+  `fmt.Println("Hello,World")`
 
-}`
+`}`
 
 
 
 ## インストール
+**※AWS Cloud9を使用する場合にはインストールの必要はない**
 
 パッケージがあるか確認
 
@@ -100,3 +101,21 @@ func main(){
 ``$ go build hello.go``
 
 `$ ./hello`
+
+
+
+## Tips
+・YouTubeもGoで書かれているとか。
+
+
+***
+文献引用・参照サイト：
+
+・[Goを学びはじめるのに参考になるサイト](https://qiita.com/takanorig/items/18f6409dd830cc76a086)
+
+
+・[プログラミング言語Goの情報サイト](http://golang.jp/)
+
+
+・[Go（プログラミング言語）](https://ja.wikipedia.org/wiki/Go_(%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0%E8%A8%80%E8%AA%9E))
+
